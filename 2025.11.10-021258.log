@@ -1,0 +1,469 @@
+2025-11-10 02:12:58,137 - Log file for this run: C:\Users\cabao\Documents\CabaobaoLab\Projects\ai8x-training\logs\2025.11.10-021258\2025.11.10-021258.log
+2025-11-10 02:12:58,965 - Optimizer Type: <class 'torch.optim.adam.Adam'>
+2025-11-10 02:12:58,965 - Optimizer Args: {'lr': 0.001, 'betas': (0.9, 0.999), 'eps': 1e-08, 'weight_decay': 0.0, 'amsgrad': False, 'maximize': False, 'foreach': None, 'capturable': False, 'differentiable': False, 'fused': None, 'decoupled_weight_decay': False}
+2025-11-10 02:13:42,006 - Dataset sizes:
+	training=7438
+	validation=826
+	test=99
+2025-11-10 02:13:42,006 - Reading compression schedule from: policies/schedule-kidsadult.yaml
+2025-11-10 02:13:42,025 - 
+
+2025-11-10 02:13:42,026 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:14:25,827 - Epoch: [0][   30/   30]    Overall Loss 0.653477    Objective Loss 0.653477    Top1 57.777778    LR 0.001000    Time 1.459890    
+2025-11-10 02:14:27,635 - --- validate (epoch=0)-----------
+2025-11-10 02:14:27,636 - 826 samples (256 per mini-batch)
+2025-11-10 02:15:03,142 - Epoch: [0][    4/    4]    Loss 0.639454    Top1 64.648910    
+2025-11-10 02:15:05,091 - ==> Top1: 64.649    Loss: 0.639
+
+2025-11-10 02:15:05,092 - ==> Confusion:
+[[263 153]
+ [139 271]]
+
+2025-11-10 02:15:05,190 - ==> Best [Top1: 64.649   Sparsity:0.00   Params: 57776 on epoch: 0]
+2025-11-10 02:15:05,191 - Saving checkpoint to: logs\2025.11.10-021258\checkpoint.pth.tar
+2025-11-10 02:15:05,209 - 
+
+2025-11-10 02:15:05,209 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:15:51,603 - Epoch: [1][   30/   30]    Overall Loss 0.639960    Objective Loss 0.639960    Top1 60.000000    LR 0.001000    Time 1.546422    
+2025-11-10 02:15:53,560 - --- validate (epoch=1)-----------
+2025-11-10 02:15:53,560 - 826 samples (256 per mini-batch)
+2025-11-10 02:16:33,557 - Epoch: [1][    4/    4]    Loss 0.616405    Top1 64.285714    
+2025-11-10 02:16:35,770 - ==> Top1: 64.286    Loss: 0.616
+
+2025-11-10 02:16:35,771 - ==> Confusion:
+[[242 174]
+ [121 289]]
+
+2025-11-10 02:16:35,852 - ==> Best [Top1: 64.649   Sparsity:0.00   Params: 57776 on epoch: 0]
+2025-11-10 02:16:35,852 - Saving checkpoint to: logs\2025.11.10-021258\checkpoint.pth.tar
+2025-11-10 02:16:35,869 - 
+
+2025-11-10 02:16:35,869 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:17:18,209 - Epoch: [2][   30/   30]    Overall Loss 0.608136    Objective Loss 0.608136    Top1 67.407407    LR 0.001000    Time 1.411248    
+2025-11-10 02:17:20,000 - --- validate (epoch=2)-----------
+2025-11-10 02:17:20,000 - 826 samples (256 per mini-batch)
+2025-11-10 02:17:55,720 - Epoch: [2][    4/    4]    Loss 0.630713    Top1 65.375303    
+2025-11-10 02:17:57,582 - ==> Top1: 65.375    Loss: 0.631
+
+2025-11-10 02:17:57,583 - ==> Confusion:
+[[217 199]
+ [ 87 323]]
+
+2025-11-10 02:17:57,663 - ==> Best [Top1: 65.375   Sparsity:0.00   Params: 57776 on epoch: 2]
+2025-11-10 02:17:57,663 - Saving checkpoint to: logs\2025.11.10-021258\checkpoint.pth.tar
+2025-11-10 02:17:57,684 - 
+
+2025-11-10 02:17:57,685 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:18:38,856 - Epoch: [3][   30/   30]    Overall Loss 0.585108    Objective Loss 0.585108    Top1 63.703704    LR 0.001000    Time 1.372294    
+2025-11-10 02:18:40,608 - --- validate (epoch=3)-----------
+2025-11-10 02:18:40,609 - 826 samples (256 per mini-batch)
+2025-11-10 02:19:17,293 - Epoch: [3][    4/    4]    Loss 0.592812    Top1 68.038741    
+2025-11-10 02:19:19,247 - ==> Top1: 68.039    Loss: 0.593
+
+2025-11-10 02:19:19,247 - ==> Confusion:
+[[294 122]
+ [142 268]]
+
+2025-11-10 02:19:19,317 - ==> Best [Top1: 68.039   Sparsity:0.00   Params: 57776 on epoch: 3]
+2025-11-10 02:19:19,318 - Saving checkpoint to: logs\2025.11.10-021258\checkpoint.pth.tar
+2025-11-10 02:19:19,337 - 
+
+2025-11-10 02:19:19,337 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:20:00,518 - Epoch: [4][   30/   30]    Overall Loss 0.568466    Objective Loss 0.568466    Top1 67.407407    LR 0.001000    Time 1.372552    
+2025-11-10 02:20:02,245 - --- validate (epoch=4)-----------
+2025-11-10 02:20:02,246 - 826 samples (256 per mini-batch)
+2025-11-10 02:20:37,871 - Epoch: [4][    4/    4]    Loss 0.572286    Top1 68.886199    
+2025-11-10 02:20:39,707 - ==> Top1: 68.886    Loss: 0.572
+
+2025-11-10 02:20:39,709 - ==> Confusion:
+[[272 144]
+ [113 297]]
+
+2025-11-10 02:20:39,784 - ==> Best [Top1: 68.886   Sparsity:0.00   Params: 57776 on epoch: 4]
+2025-11-10 02:20:39,785 - Saving checkpoint to: logs\2025.11.10-021258\checkpoint.pth.tar
+2025-11-10 02:20:39,800 - 
+
+2025-11-10 02:20:39,800 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:21:23,952 - Epoch: [5][   30/   30]    Overall Loss 0.555041    Objective Loss 0.555041    Top1 70.000000    LR 0.001000    Time 1.471661    
+2025-11-10 02:21:25,771 - --- validate (epoch=5)-----------
+2025-11-10 02:21:25,771 - 826 samples (256 per mini-batch)
+2025-11-10 02:22:05,253 - Epoch: [5][    4/    4]    Loss 0.578984    Top1 68.765133    
+2025-11-10 02:22:07,248 - ==> Top1: 68.765    Loss: 0.579
+
+2025-11-10 02:22:07,249 - ==> Confusion:
+[[269 147]
+ [111 299]]
+
+2025-11-10 02:22:07,326 - ==> Best [Top1: 68.886   Sparsity:0.00   Params: 57776 on epoch: 4]
+2025-11-10 02:22:07,328 - Saving checkpoint to: logs\2025.11.10-021258\checkpoint.pth.tar
+2025-11-10 02:22:07,342 - 
+
+2025-11-10 02:22:07,342 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:22:52,540 - Epoch: [6][   30/   30]    Overall Loss 0.517997    Objective Loss 0.517997    Top1 71.481481    LR 0.001000    Time 1.506493    
+2025-11-10 02:22:54,457 - --- validate (epoch=6)-----------
+2025-11-10 02:22:54,458 - 826 samples (256 per mini-batch)
+2025-11-10 02:23:33,423 - Epoch: [6][    4/    4]    Loss 0.614094    Top1 62.832930    
+2025-11-10 02:23:35,362 - ==> Top1: 62.833    Loss: 0.614
+
+2025-11-10 02:23:35,362 - ==> Confusion:
+[[154 262]
+ [ 45 365]]
+
+2025-11-10 02:23:35,446 - ==> Best [Top1: 68.886   Sparsity:0.00   Params: 57776 on epoch: 4]
+2025-11-10 02:23:35,447 - Saving checkpoint to: logs\2025.11.10-021258\checkpoint.pth.tar
+2025-11-10 02:23:35,464 - 
+
+2025-11-10 02:23:35,464 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:24:20,165 - Epoch: [7][   30/   30]    Overall Loss 0.496651    Objective Loss 0.496651    Top1 78.148148    LR 0.001000    Time 1.489922    
+2025-11-10 02:24:22,002 - --- validate (epoch=7)-----------
+2025-11-10 02:24:22,003 - 826 samples (256 per mini-batch)
+2025-11-10 02:25:00,623 - Epoch: [7][    4/    4]    Loss 0.554393    Top1 68.765133    
+2025-11-10 02:25:02,638 - ==> Top1: 68.765    Loss: 0.554
+
+2025-11-10 02:25:02,638 - ==> Confusion:
+[[336  80]
+ [178 232]]
+
+2025-11-10 02:25:02,723 - ==> Best [Top1: 68.886   Sparsity:0.00   Params: 57776 on epoch: 4]
+2025-11-10 02:25:02,725 - Saving checkpoint to: logs\2025.11.10-021258\checkpoint.pth.tar
+2025-11-10 02:25:02,737 - 
+
+2025-11-10 02:25:02,738 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:25:47,561 - Epoch: [8][   30/   30]    Overall Loss 0.499679    Objective Loss 0.499679    Top1 77.407407    LR 0.001000    Time 1.494007    
+2025-11-10 02:25:49,513 - --- validate (epoch=8)-----------
+2025-11-10 02:25:49,513 - 826 samples (256 per mini-batch)
+2025-11-10 02:26:28,557 - Epoch: [8][    4/    4]    Loss 0.534676    Top1 72.518160    
+2025-11-10 02:26:30,526 - ==> Top1: 72.518    Loss: 0.535
+
+2025-11-10 02:26:30,527 - ==> Confusion:
+[[271 145]
+ [ 82 328]]
+
+2025-11-10 02:26:30,605 - ==> Best [Top1: 72.518   Sparsity:0.00   Params: 57776 on epoch: 8]
+2025-11-10 02:26:30,606 - Saving checkpoint to: logs\2025.11.10-021258\checkpoint.pth.tar
+2025-11-10 02:26:30,625 - 
+
+2025-11-10 02:26:30,625 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:27:16,977 - Epoch: [9][   30/   30]    Overall Loss 0.452422    Objective Loss 0.452422    Top1 82.222222    LR 0.001000    Time 1.544932    
+2025-11-10 02:27:18,917 - --- validate (epoch=9)-----------
+2025-11-10 02:27:18,919 - 826 samples (256 per mini-batch)
+2025-11-10 02:27:57,917 - Epoch: [9][    4/    4]    Loss 0.504144    Top1 72.881356    
+2025-11-10 02:27:59,902 - ==> Top1: 72.881    Loss: 0.504
+
+2025-11-10 02:27:59,902 - ==> Confusion:
+[[278 138]
+ [ 86 324]]
+
+2025-11-10 02:28:00,000 - ==> Best [Top1: 72.881   Sparsity:0.00   Params: 57776 on epoch: 9]
+2025-11-10 02:28:00,000 - Saving checkpoint to: logs\2025.11.10-021258\checkpoint.pth.tar
+2025-11-10 02:28:00,050 - 
+
+2025-11-10 02:28:00,051 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:28:46,024 - Epoch: [10][   30/   30]    Overall Loss 0.535388    Objective Loss 0.535388    Top1 76.666667    LR 0.001000    Time 1.532440    
+2025-11-10 02:28:47,994 - --- validate (epoch=10)-----------
+2025-11-10 02:28:47,994 - 826 samples (256 per mini-batch)
+2025-11-10 02:29:26,787 - Epoch: [10][    4/    4]    Loss 0.528534    Top1 72.518160    
+2025-11-10 02:29:28,794 - ==> Top1: 72.518    Loss: 0.529
+
+2025-11-10 02:29:28,795 - ==> Confusion:
+[[283 133]
+ [ 94 316]]
+
+2025-11-10 02:29:28,873 - ==> Best [Top1: 72.518   Sparsity:0.00   Params: 57776 on epoch: 10]
+2025-11-10 02:29:28,874 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:29:28,893 - 
+
+2025-11-10 02:29:28,894 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:30:15,163 - Epoch: [11][   30/   30]    Overall Loss 0.402627    Objective Loss 0.402627    Top1 86.666667    LR 0.001000    Time 1.542155    
+2025-11-10 02:30:17,036 - --- validate (epoch=11)-----------
+2025-11-10 02:30:17,036 - 826 samples (256 per mini-batch)
+2025-11-10 02:30:55,774 - Epoch: [11][    4/    4]    Loss 0.531833    Top1 75.907990    
+2025-11-10 02:30:57,966 - ==> Top1: 75.908    Loss: 0.532
+
+2025-11-10 02:30:57,967 - ==> Confusion:
+[[310 106]
+ [ 93 317]]
+
+2025-11-10 02:30:58,143 - ==> Best [Top1: 75.908   Sparsity:0.00   Params: 57776 on epoch: 11]
+2025-11-10 02:30:58,145 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:30:58,174 - 
+
+2025-11-10 02:30:58,175 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:31:50,856 - Epoch: [12][   30/   30]    Overall Loss 0.347488    Objective Loss 0.347488    Top1 86.666667    LR 0.001000    Time 1.755841    
+2025-11-10 02:31:52,838 - --- validate (epoch=12)-----------
+2025-11-10 02:31:52,838 - 826 samples (256 per mini-batch)
+2025-11-10 02:32:28,953 - Epoch: [12][    4/    4]    Loss 0.494038    Top1 76.876513    
+2025-11-10 02:32:30,789 - ==> Top1: 76.877    Loss: 0.494
+
+2025-11-10 02:32:30,790 - ==> Confusion:
+[[326  90]
+ [101 309]]
+
+2025-11-10 02:32:30,868 - ==> Best [Top1: 76.877   Sparsity:0.00   Params: 57776 on epoch: 12]
+2025-11-10 02:32:30,868 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:32:30,883 - 
+
+2025-11-10 02:32:30,883 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:33:13,588 - Epoch: [13][   30/   30]    Overall Loss 0.322346    Objective Loss 0.322346    Top1 85.185185    LR 0.001000    Time 1.423463    
+2025-11-10 02:33:15,356 - --- validate (epoch=13)-----------
+2025-11-10 02:33:15,357 - 826 samples (256 per mini-batch)
+2025-11-10 02:33:51,146 - Epoch: [13][    4/    4]    Loss 0.493772    Top1 77.845036    
+2025-11-10 02:33:52,980 - ==> Top1: 77.845    Loss: 0.494
+
+2025-11-10 02:33:52,980 - ==> Confusion:
+[[349  67]
+ [116 294]]
+
+2025-11-10 02:33:53,061 - ==> Best [Top1: 77.845   Sparsity:0.00   Params: 57776 on epoch: 13]
+2025-11-10 02:33:53,061 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:33:53,079 - 
+
+2025-11-10 02:33:53,079 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:34:35,248 - Epoch: [14][   30/   30]    Overall Loss 0.281396    Objective Loss 0.281396    Top1 85.185185    LR 0.001000    Time 1.405620    
+2025-11-10 02:34:36,961 - --- validate (epoch=14)-----------
+2025-11-10 02:34:36,961 - 826 samples (256 per mini-batch)
+2025-11-10 02:35:12,705 - Epoch: [14][    4/    4]    Loss 0.488883    Top1 77.845036    
+2025-11-10 02:35:14,632 - ==> Top1: 77.845    Loss: 0.489
+
+2025-11-10 02:35:14,633 - ==> Confusion:
+[[325  91]
+ [ 92 318]]
+
+2025-11-10 02:35:14,707 - ==> Best [Top1: 77.845   Sparsity:0.00   Params: 57776 on epoch: 14]
+2025-11-10 02:35:14,708 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:35:14,722 - 
+
+2025-11-10 02:35:14,722 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:35:58,708 - Epoch: [15][   30/   30]    Overall Loss 0.260706    Objective Loss 0.260706    Top1 89.629630    LR 0.001000    Time 1.466054    
+2025-11-10 02:36:00,628 - --- validate (epoch=15)-----------
+2025-11-10 02:36:00,629 - 826 samples (256 per mini-batch)
+2025-11-10 02:36:39,461 - Epoch: [15][    4/    4]    Loss 0.472738    Top1 77.966102    
+2025-11-10 02:36:41,501 - ==> Top1: 77.966    Loss: 0.473
+
+2025-11-10 02:36:41,502 - ==> Confusion:
+[[324  92]
+ [ 90 320]]
+
+2025-11-10 02:36:41,589 - ==> Best [Top1: 77.966   Sparsity:0.00   Params: 57776 on epoch: 15]
+2025-11-10 02:36:41,589 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:36:41,608 - 
+
+2025-11-10 02:36:41,609 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:37:27,497 - Epoch: [16][   30/   30]    Overall Loss 0.244022    Objective Loss 0.244022    Top1 90.370370    LR 0.001000    Time 1.529608    
+2025-11-10 02:37:29,320 - --- validate (epoch=16)-----------
+2025-11-10 02:37:29,320 - 826 samples (256 per mini-batch)
+2025-11-10 02:38:07,825 - Epoch: [16][    4/    4]    Loss 0.483546    Top1 78.934625    
+2025-11-10 02:38:09,766 - ==> Top1: 78.935    Loss: 0.484
+
+2025-11-10 02:38:09,767 - ==> Confusion:
+[[364  52]
+ [122 288]]
+
+2025-11-10 02:38:09,850 - ==> Best [Top1: 78.935   Sparsity:0.00   Params: 57776 on epoch: 16]
+2025-11-10 02:38:09,850 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:38:09,866 - 
+
+2025-11-10 02:38:09,867 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:38:54,904 - Epoch: [17][   30/   30]    Overall Loss 0.217035    Objective Loss 0.217035    Top1 88.888889    LR 0.001000    Time 1.501179    
+2025-11-10 02:38:56,725 - --- validate (epoch=17)-----------
+2025-11-10 02:38:56,726 - 826 samples (256 per mini-batch)
+2025-11-10 02:39:35,612 - Epoch: [17][    4/    4]    Loss 0.507805    Top1 78.571429    
+2025-11-10 02:39:37,573 - ==> Top1: 78.571    Loss: 0.508
+
+2025-11-10 02:39:37,574 - ==> Confusion:
+[[342  74]
+ [103 307]]
+
+2025-11-10 02:39:37,657 - ==> Best [Top1: 78.935   Sparsity:0.00   Params: 57776 on epoch: 16]
+2025-11-10 02:39:37,659 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:39:37,672 - 
+
+2025-11-10 02:39:37,673 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:40:22,208 - Epoch: [18][   30/   30]    Overall Loss 0.218828    Objective Loss 0.218828    Top1 85.555556    LR 0.001000    Time 1.484464    
+2025-11-10 02:40:23,941 - --- validate (epoch=18)-----------
+2025-11-10 02:40:23,941 - 826 samples (256 per mini-batch)
+2025-11-10 02:40:59,402 - Epoch: [18][    4/    4]    Loss 0.540226    Top1 78.813559    
+2025-11-10 02:41:01,346 - ==> Top1: 78.814    Loss: 0.540
+
+2025-11-10 02:41:01,346 - ==> Confusion:
+[[358  58]
+ [117 293]]
+
+2025-11-10 02:41:01,421 - ==> Best [Top1: 78.935   Sparsity:0.00   Params: 57776 on epoch: 16]
+2025-11-10 02:41:01,421 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:41:01,431 - 
+
+2025-11-10 02:41:01,431 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:41:43,068 - Epoch: [19][   30/   30]    Overall Loss 0.224305    Objective Loss 0.224305    Top1 92.592593    LR 0.001000    Time 1.387842    
+2025-11-10 02:41:44,801 - --- validate (epoch=19)-----------
+2025-11-10 02:41:44,802 - 826 samples (256 per mini-batch)
+2025-11-10 02:42:20,368 - Epoch: [19][    4/    4]    Loss 0.499531    Top1 80.266344    
+2025-11-10 02:42:22,198 - ==> Top1: 80.266    Loss: 0.500
+
+2025-11-10 02:42:22,199 - ==> Confusion:
+[[343  73]
+ [ 90 320]]
+
+2025-11-10 02:42:22,271 - ==> Best [Top1: 80.266   Sparsity:0.00   Params: 57776 on epoch: 19]
+2025-11-10 02:42:22,272 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:42:22,284 - 
+
+2025-11-10 02:42:22,285 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:43:04,593 - Epoch: [20][   30/   30]    Overall Loss 0.171762    Objective Loss 0.171762    Top1 92.222222    LR 0.000600    Time 1.410211    
+2025-11-10 02:43:06,296 - --- validate (epoch=20)-----------
+2025-11-10 02:43:06,296 - 826 samples (256 per mini-batch)
+2025-11-10 02:43:41,918 - Epoch: [20][    4/    4]    Loss 0.434077    Top1 81.598063    
+2025-11-10 02:43:43,784 - ==> Top1: 81.598    Loss: 0.434
+
+2025-11-10 02:43:43,784 - ==> Confusion:
+[[351  65]
+ [ 87 323]]
+
+2025-11-10 02:43:43,865 - ==> Best [Top1: 81.598   Sparsity:0.00   Params: 57776 on epoch: 20]
+2025-11-10 02:43:43,866 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:43:43,880 - 
+
+2025-11-10 02:43:43,880 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:44:28,733 - Epoch: [21][   30/   30]    Overall Loss 0.157869    Objective Loss 0.157869    Top1 92.962963    LR 0.000600    Time 1.495022    
+2025-11-10 02:44:30,613 - --- validate (epoch=21)-----------
+2025-11-10 02:44:30,613 - 826 samples (256 per mini-batch)
+2025-11-10 02:45:09,703 - Epoch: [21][    4/    4]    Loss 0.481659    Top1 81.113801    
+2025-11-10 02:45:11,666 - ==> Top1: 81.114    Loss: 0.482
+
+2025-11-10 02:45:11,666 - ==> Confusion:
+[[344  72]
+ [ 84 326]]
+
+2025-11-10 02:45:11,747 - ==> Best [Top1: 81.598   Sparsity:0.00   Params: 57776 on epoch: 20]
+2025-11-10 02:45:11,747 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:45:11,763 - 
+
+2025-11-10 02:45:11,764 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:45:57,064 - Epoch: [22][   30/   30]    Overall Loss 0.151951    Objective Loss 0.151951    Top1 94.444444    LR 0.000600    Time 1.509903    
+2025-11-10 02:45:58,969 - --- validate (epoch=22)-----------
+2025-11-10 02:45:58,970 - 826 samples (256 per mini-batch)
+2025-11-10 02:46:38,273 - Epoch: [22][    4/    4]    Loss 0.463898    Top1 82.082324    
+2025-11-10 02:46:40,241 - ==> Top1: 82.082    Loss: 0.464
+
+2025-11-10 02:46:40,241 - ==> Confusion:
+[[359  57]
+ [ 91 319]]
+
+2025-11-10 02:46:40,326 - ==> Best [Top1: 82.082   Sparsity:0.00   Params: 57776 on epoch: 22]
+2025-11-10 02:46:40,327 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:46:40,343 - 
+
+2025-11-10 02:46:40,343 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:47:26,454 - Epoch: [23][   30/   30]    Overall Loss 0.146626    Objective Loss 0.146626    Top1 95.185185    LR 0.000600    Time 1.537021    
+2025-11-10 02:47:28,333 - --- validate (epoch=23)-----------
+2025-11-10 02:47:28,334 - 826 samples (256 per mini-batch)
+2025-11-10 02:48:07,255 - Epoch: [23][    4/    4]    Loss 0.481335    Top1 80.750605    
+2025-11-10 02:48:09,201 - ==> Top1: 80.751    Loss: 0.481
+
+2025-11-10 02:48:09,202 - ==> Confusion:
+[[341  75]
+ [ 84 326]]
+
+2025-11-10 02:48:09,284 - ==> Best [Top1: 82.082   Sparsity:0.00   Params: 57776 on epoch: 22]
+2025-11-10 02:48:09,284 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:48:09,298 - 
+
+2025-11-10 02:48:09,299 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:48:55,503 - Epoch: [24][   30/   30]    Overall Loss 0.135847    Objective Loss 0.135847    Top1 96.296296    LR 0.000600    Time 1.540022    
+2025-11-10 02:48:57,393 - --- validate (epoch=24)-----------
+2025-11-10 02:48:57,393 - 826 samples (256 per mini-batch)
+2025-11-10 02:49:37,225 - Epoch: [24][    4/    4]    Loss 0.433988    Top1 81.961259    
+2025-11-10 02:49:39,159 - ==> Top1: 81.961    Loss: 0.434
+
+2025-11-10 02:49:39,159 - ==> Confusion:
+[[344  72]
+ [ 77 333]]
+
+2025-11-10 02:49:39,257 - ==> Best [Top1: 82.082   Sparsity:0.00   Params: 57776 on epoch: 22]
+2025-11-10 02:49:39,258 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:49:39,272 - 
+
+2025-11-10 02:49:39,273 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:50:24,347 - Epoch: [25][   30/   30]    Overall Loss 0.122518    Objective Loss 0.122518    Top1 97.777778    LR 0.000600    Time 1.502455    
+2025-11-10 02:50:26,269 - --- validate (epoch=25)-----------
+2025-11-10 02:50:26,270 - 826 samples (256 per mini-batch)
+2025-11-10 02:51:04,794 - Epoch: [25][    4/    4]    Loss 0.501326    Top1 81.234867    
+2025-11-10 02:51:06,744 - ==> Top1: 81.235    Loss: 0.501
+
+2025-11-10 02:51:06,746 - ==> Confusion:
+[[345  71]
+ [ 84 326]]
+
+2025-11-10 02:51:06,829 - ==> Best [Top1: 82.082   Sparsity:0.00   Params: 57776 on epoch: 22]
+2025-11-10 02:51:06,829 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:51:06,842 - 
+
+2025-11-10 02:51:06,844 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:51:51,777 - Epoch: [26][   30/   30]    Overall Loss 0.116795    Objective Loss 0.116795    Top1 95.925926    LR 0.000600    Time 1.497705    
+2025-11-10 02:51:53,835 - --- validate (epoch=26)-----------
+2025-11-10 02:51:53,836 - 826 samples (256 per mini-batch)
+2025-11-10 02:52:32,574 - Epoch: [26][    4/    4]    Loss 0.441470    Top1 81.355932    
+2025-11-10 02:52:34,583 - ==> Top1: 81.356    Loss: 0.441
+
+2025-11-10 02:52:34,585 - ==> Confusion:
+[[324  92]
+ [ 62 348]]
+
+2025-11-10 02:52:34,672 - ==> Best [Top1: 82.082   Sparsity:0.00   Params: 57776 on epoch: 22]
+2025-11-10 02:52:34,673 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:52:34,685 - 
+
+2025-11-10 02:52:34,685 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:53:20,492 - Epoch: [27][   30/   30]    Overall Loss 0.114616    Objective Loss 0.114616    Top1 95.185185    LR 0.000600    Time 1.526840    
+2025-11-10 02:53:22,351 - --- validate (epoch=27)-----------
+2025-11-10 02:53:22,352 - 826 samples (256 per mini-batch)
+2025-11-10 02:54:00,914 - Epoch: [27][    4/    4]    Loss 0.454121    Top1 81.476998    
+2025-11-10 02:54:02,868 - ==> Top1: 81.477    Loss: 0.454
+
+2025-11-10 02:54:02,869 - ==> Confusion:
+[[345  71]
+ [ 82 328]]
+
+2025-11-10 02:54:02,954 - ==> Best [Top1: 82.082   Sparsity:0.00   Params: 57776 on epoch: 22]
+2025-11-10 02:54:02,954 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:54:02,967 - 
+
+2025-11-10 02:54:02,967 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:54:47,851 - Epoch: [28][   30/   30]    Overall Loss 0.105993    Objective Loss 0.105993    Top1 98.148148    LR 0.000600    Time 1.496089    
+2025-11-10 02:54:49,771 - --- validate (epoch=28)-----------
+2025-11-10 02:54:49,772 - 826 samples (256 per mini-batch)
+2025-11-10 02:55:28,086 - Epoch: [28][    4/    4]    Loss 0.535497    Top1 81.476998    
+2025-11-10 02:55:30,027 - ==> Top1: 81.477    Loss: 0.535
+
+2025-11-10 02:55:30,028 - ==> Confusion:
+[[348  68]
+ [ 85 325]]
+
+2025-11-10 02:55:30,110 - ==> Best [Top1: 82.082   Sparsity:0.00   Params: 57776 on epoch: 22]
+2025-11-10 02:55:30,111 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:55:30,123 - 
+
+2025-11-10 02:55:30,124 - Training epoch: 7438 samples (256 per mini-batch)
+2025-11-10 02:56:15,430 - Epoch: [29][   30/   30]    Overall Loss 0.105481    Objective Loss 0.105481    Top1 94.444444    LR 0.000600    Time 1.510180    
+2025-11-10 02:56:17,322 - --- validate (epoch=29)-----------
+2025-11-10 02:56:17,322 - 826 samples (256 per mini-batch)
+2025-11-10 02:56:56,049 - Epoch: [29][    4/    4]    Loss 0.497168    Top1 81.719128    
+2025-11-10 02:56:58,045 - ==> Top1: 81.719    Loss: 0.497
+
+2025-11-10 02:56:58,046 - ==> Confusion:
+[[342  74]
+ [ 77 333]]
+
+2025-11-10 02:56:58,129 - ==> Best [Top1: 82.082   Sparsity:0.00   Params: 57776 on epoch: 22]
+2025-11-10 02:56:58,130 - Saving checkpoint to: logs\2025.11.10-021258\qat_checkpoint.pth.tar
+2025-11-10 02:56:58,145 - --- test ---------------------
+2025-11-10 02:56:58,145 - 99 samples (256 per mini-batch)
+2025-11-10 02:57:36,162 - Test: [    1/    1]    Loss 1.093521    Top1 68.686869    
+2025-11-10 02:57:38,029 - ==> Top1: 68.687    Loss: 1.094
+
+2025-11-10 02:57:38,030 - ==> Confusion:
+[[38 15]
+ [16 30]]
+
+2025-11-10 02:57:38,032 - 
+2025-11-10 02:57:38,032 - Log file for this run: C:\Users\cabao\Documents\CabaobaoLab\Projects\ai8x-training\logs\2025.11.10-021258\2025.11.10-021258.log
